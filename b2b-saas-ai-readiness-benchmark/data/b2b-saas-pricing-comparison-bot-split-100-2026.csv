@@ -1,0 +1,101 @@
+company,domain,category,homepage_status,cdn_stack,has_markdown_alternate,has_content_signal,robots_status,blocks_training_bots,blocks_search_bots,wildcard_blocks_root,bot_split_strategy,has_llms_full_txt,pricing_status,pricing_raw_words,pricing_exposes_usd,pricing_contact_sales_only,pricing_has_offer_schema,sitemap_status,sitemap_urls_scanned,comparison_url_count,has_comparison_pages,sample_comparison_url
+Lago,getlago.com,Billing & Metering,200,AWS CloudFront,True,True,200,ccbot,,False,"Smart Split (Blocks Training, Allows Search)",True,200,2019,True,False,False,200,382,13,True,https://getlago.com/academy/self-hosted-vs-cloud
+Zenskar,zenskar.com,Billing & RevRec,200,Webflow,False,False,200,,,False,Open to All,False,200,1325,False,True,True,200,345,41,True,https://www.zenskar.com/alternatives
+Tabs,tabs.com,Contract-to-Cash & RevRec,200,Vercel,False,False,200,,,False,Open to All,False,200,869,True,False,False,200,463,18,True,https://www.tabs.com/blog/bookings-vs-billings-guide
+TrueRev,truerev.com,SaaS Revenue Recognition,200,Webflow,False,False,200,,,False,Open to All,False,200,1048,True,False,False,200,298,31,True,https://www.truerev.com/blog/accrual-vs-cash-basis-accounting-saas
+Solvimon,solvimon.com,Usage-Based Billing,0,Unreachable,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,368,15,True,https://www.solvimon.com/blog/solvimon-vs-chargebee
+Orb,withorb.com,Usage-Based Billing,200,Vercel,False,False,200,,,False,Open to All,False,200,2856,True,False,False,200,642,35,True,https://www.withorb.com/blog/acv-vs-arr
+Sequence,sequencehq.com,B2B Billing & CPQ,0,Unreachable,False,False,404,,,False,Missing / Blocked,False,200,1426,True,False,False,200,393,2,True,https://www.sequencehq.com/blog/how-pylon-prices-different-ai-products-agents-vs-assistants
+Stigg,stigg.io,Pricing & Entitlements,200,Webflow,False,False,200,,,False,Open to All,False,200,3098,True,False,False,200,279,13,True,https://www.stigg.io/after-tokens/2026/talks/state-of-monetization-ai-vs-saas
+RightRev,rightrev.com,Enterprise RevRec,200,Cloudflare,False,False,200,,,False,Open to All,False,404,0,False,False,False,200,231,6,True,https://www.rightrev.com/asc-606-vs-ifrs-15/
+Amberflo,amberflo.io,Cloud Metering & Billing,0,Unreachable,False,False,0,,,False,Missing / Blocked,False,0,0,False,False,False,0,0,0,False,
+DealHub,dealhub.io,CPQ & Deal Rooms,200,Vercel,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,391,11,True,https://dealhub.io/blog/billing/consumption-based-billing-vs-subscription-based-billing/
+Subskribe,subskribe.com,Quote-to-Revenue,200,Webflow,False,False,200,,,False,Open to All,False,200,973,True,False,False,200,222,7,True,https://www.subskribe.com/blog/consumption-based-pricing-vs-subscription-based-pricing
+MonetizeNow,monetizenow.io,CPQ & Usage Billing,200,Webflow,False,False,200,,,False,Open to All,False,200,1065,False,True,False,200,117,3,True,https://www.monetizenow.ai/compare/dealhub
+Nue,nue.io,RevOps Lifecycle & CPQ,200,Vercel,True,True,200,,,False,Open to All,True,404,0,False,False,False,200,225,4,True,https://www.nue.io/alternative/salesforce-cpq/
+Default,default.com,Inbound Routing & RevOps,0,Unreachable,False,True,200,,,False,Open to All,False,200,1104,True,False,False,200,335,29,True,https://www.default.com/comparison
+Momentum,momentum.io,AI RevOps & Slack Workflows,200,Webflow,False,False,200,,,False,Open to All,False,200,2173,True,False,False,200,613,14,True,https://www.momentum.io/blog/ai-notetaker-smart-vs-recorder
+Scratchpad,scratchpad.com,Salesforce Pipeline Execution,200,Vercel,False,False,200,,,False,Open to All,False,200,537,True,False,True,200,224,5,True,https://www.scratchpad.com/blog/bant-vs-meddic
+Coefficient,coefficient.io,RevOps Spreadsheet Sync,200,Cloudflare,False,False,0,,,False,Missing / Blocked,False,200,1918,True,False,False,200,671,19,True,https://coefficient.io/case-study/invicti-ai-dashboards-vs-claude
+Sweep,sweep.io,Visual Salesforce Config,0,Unreachable,False,False,0,,,False,Missing / Blocked,False,0,0,False,False,False,0,0,0,False,
+LeanData,leandata.com,Revenue Orchestration,200,Cloudflare,True,False,200,,,False,Open to All,False,200,1531,False,True,False,200,891,21,True,https://www.leandata.com/blog/build-vs-buy-ai-agents-revops/
+Dock,dock.us,Digital Sales Rooms,200,Webflow,False,False,200,,,False,Open to All,False,200,1370,True,False,False,200,1236,20,True,https://www.dock.us/compare/dealhub
+Aligned,alignedup.com,Digital Sales Rooms,200,Cloudflare,True,False,200,,,False,Open to All,False,0,0,False,False,False,200,249,6,True,https://alignedup.com/aligned-vs-accord/
+Trumpet,sendtrumpet.com,Digital Sales Rooms,200,Webflow,False,False,200,,,False,Open to All,False,200,4177,True,False,True,200,844,18,True,https://www.sendtrumpet.com/blog-posts/buyer-enablement-vs-sales-enablement-whats-the-difference
+Numeric,numeric.io,AI Month-End Close,200,Webflow,False,False,200,,,False,Open to All,False,200,2053,False,False,False,200,504,15,True,https://www.numeric.io/blog/build-vs-buy-in-the-age-of-ai
+Rillet,rillet.com,AI ERP for SaaS,200,Webflow,False,True,200,,,False,Open to All,False,200,407,False,True,False,0,0,0,False,
+Abacum,abacum.io,Mid-Market FP&A,0,Unreachable,False,False,200,,,False,Open to All,False,200,2033,False,True,True,200,1778,121,True,https://www.abacum.ai/blog/abacum-vs-anaplan-vs-workday-adaptive-planning-vs-jirav-life-sciences
+Aleph,getaleph.com,FP&A Spreadsheet Platform,200,Webflow,False,False,200,,,False,Open to All,False,200,1196,False,True,False,200,491,17,True,https://www.getaleph.com/answers/agentic-ai-vs-automation-finance
+Mosaic,mosaic.tech,Strategic Finance & FP&A,200,Cloudflare,False,False,200,,,False,Open to All,False,200,911,True,False,False,200,392,28,True,https://www.hibob.com/compare/bob-vs-alternatives-guide/
+Tesorio,tesorio.com,AR & Cash Flow Automation,0,Unreachable,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,466,20,True,https://www.tesorio.com/blog/accounts-payable-vs-accounts-receivable-understanding-the-yin-and-yang-of-business-finance
+Puzzle,puzzle.io,Startup Accounting,200,Webflow,False,False,200,,,False,Open to All,False,200,2339,True,False,True,200,458,16,True,https://puzzle.io/101-for-founders/software-vs-people-which-is-best
+Pigment,pigment.com,Enterprise Business Planning,200,Webflow,False,False,200,,,False,Open to All,False,404,0,False,False,False,200,2078,25,True,https://www.pigment.com/blog/mcp-vs-api-finance-data-integration
+Sprinto,sprinto.com,Compliance & SOC 2,403,Cloudflare,False,False,200,,,False,Open to All,False,403,0,False,False,False,403,0,0,False,
+Secureframe,secureframe.com,Security Compliance,200,Vercel,False,False,200,,,False,Open to All,False,200,826,False,False,False,200,2097,1,True,https://secureframe.com/marketplace/microsoft/compare/gcc-vs-gcc-high
+Thoropass,thoropass.com,Compliance + Audit,200,Webflow,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,799,12,True,https://www.thoropass.com/blog/cloud-security-assessment-vs-penetration-testing-whats-the-difference
+Scrut Automation,scrut.io,GRC & Risk Management,200,Webflow,False,True,200,,,False,Open to All,False,200,2961,False,True,False,200,1350,32,True,https://www.scrut.io/comparison/scrut-vs-drata
+Anecdotes,anecdotes.ai,Enterprise GRC Data,200,Webflow,True,True,200,,,False,Open to All,True,0,0,False,False,False,200,527,2,True,https://www.anecdotes.ai/post/build-vs-buy-is-dead
+Strike Graph,strikegraph.com,Flexible Compliance,200,HubSpot,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,116,5,True,https://www.strikegraph.com/blog/cmmc-vs-iso-27001
+TrustCloud,trustcloud.ai,Trust Assurance & GRC,200,Cloudflare,False,False,200,,,False,Open to All,False,200,497,False,False,False,200,517,12,True,https://www.trustcloud.ai/grc/cmmc-vs-nist-key-differences-defense-contractors-must-understand/
+Conveyor,conveyor.com,Customer Trust Portal,0,Unreachable,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,171,14,True,https://www.conveyor.com/blog-category/comparison
+Hyperproof,hyperproof.io,Continuous GRC Ops,0,Unreachable,False,False,200,,,False,Open to All,False,200,1101,False,False,False,200,626,1,True,https://hyperproof.io/resource/inherent-risk-vs-residual-risk/
+Oneleet,oneleet.com,Pentesting + Compliance,200,Vercel,False,True,200,,,False,Open to All,False,200,110,False,False,False,200,122,2,True,https://www.oneleet.com/blog/network-security-vs-data-security
+Hightouch,hightouch.com,Composable CDP & Reverse ETL,200,Vercel,False,False,200,,,False,Open to All,False,200,1073,False,True,False,200,1374,64,True,https://hightouch.com/blog/1st-vs-3rd-party-data
+RudderStack,rudderstack.com,Warehouse-Native CDP,200,Vercel,True,False,200,,,False,Open to All,False,0,0,False,False,False,200,676,40,True,https://www.rudderstack.com/blog/ai-agents-semantic-intent-vs-sql/
+Speakeasy,speakeasy.com,API SDK & Docs Tooling,200,Vercel,True,True,200,,,False,Open to All,False,200,589,True,False,False,200,1844,47,True,https://www.speakeasy.com/blog/a2a-vs-mcp
+Fern,buildwithfern.com,API SDKs & Developer Docs,200,Vercel,True,False,200,,,False,Open to All,False,200,8898,False,False,False,200,179,12,True,https://buildwithfern.com/post/cli-vs-mcp-which-api-interface-first
+Stainless,stainless.com,SDK & MCP Generation,200,Cloudflare,False,False,200,,,False,Open to All,False,200,1405,True,False,False,200,651,0,False,
+Knock,knock.app,Notification Infrastructure,200,Vercel,False,True,200,,,False,Open to All,False,200,2313,True,False,False,200,771,121,True,https://knock.app/blog/alternatives-to-braze-content-cards
+Svix,svix.com,Webhooks as a Service,200,Vercel,False,False,200,,,False,Open to All,False,200,2657,True,False,False,200,211,11,True,https://www.svix.com/alternatives/convoy/
+WorkOS,workos.com,Enterprise SSO & SCIM,200,Cloudflare,False,False,200,,,False,Open to All,True,200,601,True,False,False,200,2604,114,True,https://workos.com/blog/ai-agents-vs-service-accounts
+Hookdeck,hookdeck.com,Event Gateway & Webhooks,200,Vercel,True,True,200,,,False,Open to All,False,200,1633,True,False,False,200,1867,28,True,https://hookdeck.com/pt/webhooks/guides/alternatives-to-dead-letter-queues
+Infisical,infisical.com,Secrets Management,200,Vercel,False,False,200,,,False,Open to All,True,200,1679,True,False,False,200,288,38,True,https://infisical.com/blog/akeyless-vs-hashicorp-vault
+Doppler,doppler.com,SecretsOps Platform,0,Unreachable,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,0,0,False,
+Permit.io,permit.io,Full-Stack Authorization,200,Netlify,False,False,200,,,False,Open to All,False,0,0,False,False,False,0,0,0,False,
+Cerbos,cerbos.dev,Authorization Layer,0,Unreachable,False,False,200,,,False,Open to All,False,200,1483,True,False,False,200,814,36,True,https://www.cerbos.dev/blog/401-vs-403-error-whats-the-difference
+Stytch,stytch.com,B2B Auth & Fraud Prevention,200,AWS CloudFront,False,False,200,,,False,Open to All,True,200,763,True,False,False,200,0,0,False,
+Chameleon,chameleon.io,In-App Product Adoption,0,Unreachable,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,1476,42,True,https://www.chameleon.io/alternative
+Appcues,appcues.com,Product Adoption Platform,200,Webflow,False,False,200,,,False,Open to All,False,200,898,True,False,False,200,521,23,True,https://www.appcues.com/blog/appcues-vs-braze
+Rocketlane,rocketlane.com,PSA & Client Onboarding,200,Webflow,False,False,200,,,False,Open to All,False,0,0,False,False,False,200,1540,30,True,https://stage.rocketlane.com/compare/rocketlane-alternatives
+GuideCX,guidecx.com,Client Onboarding,200,Cloudflare,False,False,200,,,False,Open to All,False,200,1999,False,True,False,200,0,0,False,
+Arrows,arrows.to,HubSpot Onboarding Plans,0,Unreachable,False,True,200,,,False,Open to All,False,200,1341,False,True,False,200,323,4,True,https://arrows.to/arrows-vs-attention/
+Baton,hellobaton.com,Implementation Management,200,Cloudflare,False,False,200,,,False,Open to All,False,200,480,False,True,False,200,240,5,True,https://hellobaton.com/article/key-differences-customer-success-managers-vs-software-implementation-managers/
+Vitally,vitally.io,Customer Success Platform,200,Webflow,False,False,200,,,False,Open to All,False,200,932,False,True,False,0,0,0,False,
+Planhat,planhat.com,Customer Platform & NRR,200,Framer,False,False,200,,,False,Open to All,False,200,6880,False,False,False,200,1039,1,True,https://www.planhat.com/editorial/gross-revenue-retention-vs-net-revenue-retention
+Custify,custify.com,SaaS Customer Success,0,Unreachable,False,False,0,,,False,Missing / Blocked,False,0,0,False,False,False,200,47,0,False,
+Velaris,velaris.io,AI Customer Success,200,Webflow,False,False,200,,,False,Open to All,False,200,544,False,True,False,200,603,38,True,https://www.velaris.io/articles/account-exec-vs-cs-manager
+Pylon,usepylon.com,B2B Support Platform,200,Webflow,False,False,200,,,False,Open to All,False,200,2707,True,False,True,200,669,18,True,https://www.usepylon.com/blog/agentic-ai-vs-generative-ai
+Plain,plain.com,Developer & B2B Support,200,Vercel,True,True,200,,,False,Open to All,True,200,1687,True,False,False,200,516,9,True,https://plain.com/blog/plain-vs-freshdesk-comparison-2026
+Unthread,unthread.io,Slack-Native Helpdesk,200,Cloudflare,False,True,200,"gptbot,claudebot,google-extended,ccbot,anthropic-ai,applebot-extended",,False,"Smart Split (Blocks Training, Allows Search)",False,200,336,True,False,False,200,32,5,True,https://unthread.io/compare/unthread-vs-clearfeed/
+Thena,thena.ai,B2B Slack CX & Ticketing,0,Unreachable,False,False,200,,,False,Open to All,False,200,1293,False,False,False,200,267,11,True,https://www.thena.ai/post/discord-vs-slack-for-saas-businesses
+Assembled,assembled.com,Support Workforce & AI,200,Webflow,False,False,200,,,False,Open to All,False,200,2341,True,False,True,200,597,18,True,https://www.assembled.com/blog/build-vs-buy-support-ai
+Forethought,forethought.ai,Agentic CX & Support AI,0,Unreachable,False,False,200,,,False,Open to All,False,200,1167,False,True,False,200,371,9,True,https://forethought.ai/blog/build-vs-buy-ai
+Help Scout,helpscout.com,Shared Inbox & Helpdesk,200,Vercel,False,True,200,,,False,Open to All,False,200,1930,True,False,False,200,704,16,True,https://www.helpscout.com/blog/customer-service-vs-customer-experience/
+Loris,loris.ai,Conversational CX Intelligence,0,Unreachable,False,False,200,,,False,Missing / Blocked,False,200,1672,False,True,False,200,0,0,False,
+Canny,canny.io,Product Feedback & Roadmaps,200,AWS CloudFront,False,False,200,,,False,Open to All,False,200,841,True,False,True,200,93,14,True,https://canny.io/compare
+Common Room,commonroom.io,GTM Signal Intelligence,200,Netlify,True,False,200,,,False,Open to All,False,200,827,True,False,False,200,793,19,True,https://www.commonroom.io/blog/account-intent-vs-person-intent/
+UserGems,usergems.com,Champion Tracking & Signals,200,Webflow,False,True,200,"gptbot,claudebot,google-extended,applebot-extended",,False,"Smart Split (Blocks Training, Allows Search)",False,200,862,True,False,True,200,689,29,True,https://www.usergems.com/6sense-limitations/contact-level-intent-vs-account-level-intent-the-complete-guide
+Warmly,warmly.ai,Website Deanonymization,200,Webflow,False,False,200,,,False,Open to All,False,200,1384,True,False,True,200,673,62,True,https://www.warmly.ai/compare/6sense-alternatives-for-enterprises
+Koala,getkoala.com,B2B Intent & Visitor Signals,200,Cloudflare,False,False,200,,,False,Open to All,False,200,968,True,False,False,429,0,0,False,
+HockeyStack,hockeystack.com,B2B Attribution & GTM BI,200,Webflow,False,False,200,,,False,Open to All,False,200,1446,False,False,False,200,404,18,True,https://www.hockeystack.com/applied-ai/build-vs-buy-the-stack-you-cant-reasonably-build
+Dreamdata,dreamdata.io,B2B Revenue Attribution,0,Unreachable,False,False,200,,,False,Open to All,False,200,861,True,False,False,200,552,13,True,https://dreamdata.io/blog/b2b-revenue-attribution-build-vs-buy
+Factors.ai,factors.ai,Account Intelligence & Attribution,200,Webflow,False,False,200,,,False,Open to All,False,200,2083,True,False,False,200,828,81,True,https://www.factors.ai/blog-category/compare
+Metadata.io,metadata.io,B2B Demand Gen Automation,200,Other,True,True,200,,,False,Open to All,False,200,719,False,True,False,200,659,30,True,https://metadata.io/compare/6sense-alternatives
+Breadcrumbs,breadcrumbs.io,Predictive Lead Scoring,200,Cloudflare,False,False,200,,,False,Open to All,False,200,934,False,True,False,200,402,10,True,https://breadcrumbs.io/blog/alternatives-to-cold-calling/
+MadKudu,madkudu.com,PLG Lead Scoring & Signals,200,Cloudflare,False,False,200,,,False,Open to All,False,200,1385,False,True,False,200,545,10,True,https://hginsights.com/blog/6sense-vs-hg-insights-buyer-intent-platform-comparison/
+Pave,pave.com,Compensation Management,200,Webflow,False,False,200,,,False,Open to All,False,200,1909,False,True,False,200,636,13,True,https://www.pave.com/blog-posts/assessing-total-vs-annualized-equity-award-values
+Ravio,ravio.com,Tech Compensation Benchmarks,429,Vercel,False,False,429,,,False,Missing / Blocked,False,429,0,False,False,False,429,0,0,False,
+ChartHop,charthop.com,People Ops & Org Planning,200,Webflow,False,False,200,,,False,Open to All,False,200,553,False,True,False,200,611,6,True,https://www.charthop.com/compare/bamboohr
+Ashby,ashbyhq.com,All-in-One Recruiting & ATS,200,Netlify,False,False,200,,,False,Open to All,False,200,3259,True,False,False,200,492,7,True,https://www.ashbyhq.com/ashby-one/2026/london/debunking-the-speed-vs-quality-myth
+Gem,gem.com,Talent Engagement & ATS,200,Vercel,False,False,200,,,False,Open to All,False,200,1944,True,False,False,200,82,0,False,
+Pinpoint,pinpointhq.com,Mid-Market ATS,200,Webflow,False,False,200,,,False,Open to All,False,404,0,False,False,False,200,630,19,True,https://www.pinpointhq.com/compare
+Finch,tryfinch.com,Unified Employment API,200,Webflow,False,False,200,,,False,Open to All,False,200,1792,True,False,False,200,718,16,True,https://www.tryfinch.com/blog/erp-payroll-journals-vs-line-items
+Merge,merge.dev,Unified B2B Integrations API,200,Webflow,False,False,200,,,False,Open to All,False,200,887,True,False,False,200,2685,57,True,https://www.merge.dev/blog/ai-agent-vs-mcp
+Knit,getknit.dev,Embedded Unified API,200,AWS CloudFront,False,False,200,,,False,Open to All,False,200,1699,True,False,False,200,640,12,True,https://getknit.dev/blog/ai-workflow-automation-vs-rpa/
+Juro,juro.com,Browser-Native CLM,200,Webflow,False,False,200,,,False,Open to All,False,200,1297,True,False,False,200,1557,79,True,https://juro.com/alternatives
+SpotDraft,spotdraft.com,AI Contract Lifecycle (CLM),200,Webflow,False,False,200,,,False,Open to All,True,200,1020,False,True,False,200,1266,30,True,https://www.spotdraft.com/blog/addendum-vs-amendment
+LinkSquares,linksquares.com,AI Legal & Post-Sign CLM,200,Vercel,False,True,200,,,False,Open to All,False,200,508,False,True,False,200,1170,19,True,https://linksquares.com/events/Negotiating-SaaS-Agreements-In-House-Customer-vs-Vendor-Terms-That-Matter-Most/
+Malbek,malbek.io,Enterprise CLM,200,Cloudflare,False,False,200,,,False,Open to All,False,404,0,False,False,False,200,645,11,True,https://www.malbek.io/blog/ask-an-attorney-wet-signatures-vs-esignatures-which-is-better
+Tropic,tropicapp.io,Intelligent Procurement,200,Webflow,False,False,200,,,False,Open to All,False,200,2118,True,False,True,200,458,14,True,https://www.tropicapp.io/blog/contract-driven-budgeting-vs-erp
+Vertice,vertice.one,SaaS & Cloud Spend Optimization,200,Webflow,False,False,200,,,False,Open to All,False,200,1195,True,False,False,200,832,16,True,https://www.vertice.one/ad/vertice-vs-najar-form
+Procurify,procurify.com,Procure-to-Pay Automation,200,Cloudflare,False,False,200,,,False,Open to All,False,200,1997,True,False,False,200,351,15,True,https://www.procurify.com/blog/direct-vs-indirect-procurement/

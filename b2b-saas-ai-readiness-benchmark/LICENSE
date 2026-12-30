@@ -1,0 +1,43 @@
+# Dual License
+
+This repository uses two separate licenses for code and data:
+
+1. **Code (`audit_domain.py`) — MIT License**
+2. **Dataset (`data/b2b-saas-ai-readiness-100-2026.csv`) — Creative Commons Attribution 4.0 International (CC BY 4.0)**
+
+---
+
+## MIT License (Code)
+
+Copyright (c) 2026 Sterling Cite / Vinayak Pandey
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Creative Commons Attribution 4.0 International (Dataset)
+
+The dataset in `data/b2b-saas-ai-readiness-100-2026.csv` is licensed under CC BY 4.0.
+Full license text: https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt the dataset for any purpose, including commercial use,
+provided you give appropriate credit and link to the original study:
+
+Sterling Cite (2026). 2027 B2B SaaS AI Search Readiness Study (N=100).
+https://sterlingcite.com/blog/100-b2b-saas-ai-readiness-study-2027.html

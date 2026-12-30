@@ -1,0 +1,101 @@
+company,domain,category,homepage_status,robots_valid,blocked_ai_bots,robots_has_sitemap,has_llms_txt,jsonld_blocks,jsonld_types,has_software_app_schema,has_org_schema,has_faq_schema,same_as_count,raw_html_words
+Lago,getlago.com,Billing & Metering,200,True,ccbot,True,True,2,"Answer,BreadcrumbList,ContactPoint,EntryPoint,FAQPage,ListItem,Offer,Organization,PostalAddress,Question,SearchAction,Service,SoftwareApplication,SpeakableSpecification,WebPage,WebSite",True,True,True,4,2339
+Zenskar,zenskar.com,Billing & RevRec,200,True,,True,True,6,"Answer,BreadcrumbList,FAQPage,ImageObject,ListItem,Organization,PostalAddress,Question,SoftwareApplication,WebPage,WebSite",True,True,True,3,1766
+Tabs,tabs.com,Contract-to-Cash & RevRec,200,True,,True,True,2,"ImageObject,Organization,WebPage,WebSite",False,True,False,3,970
+TrueRev,truerev.com,SaaS Revenue Recognition,200,True,,True,False,1,"Answer,FAQPage,Offer,Organization,Question,SoftwareApplication,WebSite",True,True,True,0,1756
+Solvimon,solvimon.com,Usage-Based Billing,200,True,,True,True,1,"ContactPoint,Organization,PostalAddress,WebSite",False,True,False,18,356
+Orb,withorb.com,Usage-Based Billing,200,True,,True,False,1,Organization,False,True,False,3,1047
+Sequence,sequencehq.com,B2B Billing & CPQ,200,False,,False,True,0,,False,False,False,0,4444
+Stigg,stigg.io,Pricing & Entitlements,200,True,,True,True,1,"Organization,WebSite",False,True,False,3,1214
+RightRev,rightrev.com,Enterprise RevRec,200,True,,True,True,7,"BreadcrumbList,EntryPoint,ImageObject,ListItem,Organization,Person,PostalAddress,PropertyValueSpecification,Quotation,ReadAction,SearchAction,SoftwareApplication,VideoObject,WebPage,WebSite",True,True,False,5,730
+Amberflo,amberflo.io,Cloud Metering & Billing,0,False,,False,False,0,,False,False,False,0,0
+DealHub,dealhub.io,CPQ & Deal Rooms,200,True,,True,True,2,"Answer,EntryPoint,FAQPage,ImageObject,Organization,PropertyValueSpecification,QuantitativeValue,Question,ReadAction,SearchAction,WebPage,WebSite",False,True,True,3,2770
+Subskribe,subskribe.com,Quote-to-Revenue,200,True,,True,False,0,,False,False,False,0,1325
+MonetizeNow,monetizenow.io,CPQ & Usage Billing,200,True,,True,True,1,"Answer,FAQPage,Organization,Person,PostalAddress,Question,SoftwareApplication,WebPage,WebSite",True,True,True,3,3039
+Nue,nue.io,RevOps Lifecycle & CPQ,200,True,,True,True,2,"EntryPoint,Organization,SearchAction,WebSite",False,True,False,3,1098
+Default,default.com,Inbound Routing & RevOps,200,True,,True,True,2,"Organization,WebSite",False,True,False,2,1385
+Momentum,momentum.io,AI RevOps & Slack Workflows,200,True,,True,True,4,"AggregateRating,Answer,BreadcrumbList,BusinessAudience,ContactPoint,FAQPage,ImageObject,ListItem,Offer,Organization,Person,QuantitativeValue,Question,Rating,Review,SoftwareApplication,UnitPriceSpecification,WebPage,WebSite",True,True,True,6,6979
+Scratchpad,scratchpad.com,Salesforce Pipeline Execution,200,True,,True,True,2,"AggregateOffer,ContactPoint,ImageObject,Organization,Product,SpeakableSpecification,WebPage,WebSite",False,True,False,6,1189
+Coefficient,coefficient.io,RevOps Spreadsheet Sync,200,True,,True,True,1,"Answer,ContactPoint,FAQPage,ImageObject,Organization,Person,Place,PostalAddress,Question,SoftwareApplication,WebPage,WebSite",True,True,True,8,2373
+Sweep,sweep.io,Visual Salesforce Config,200,True,,True,True,3,"AggregateOffer,Organization,ReadAction,SoftwareApplication,WebPage,WebSite",True,True,False,4,21978
+LeanData,leandata.com,Revenue Orchestration,200,True,,True,True,1,"BreadcrumbList,EntryPoint,ImageObject,ListItem,Organization,PropertyValueSpecification,ReadAction,SearchAction,WebPage,WebSite",False,True,False,5,1109
+Dock,dock.us,Digital Sales Rooms,200,True,,True,True,0,,False,False,False,0,3735
+Aligned,alignedup.com,Digital Sales Rooms,520,False,,False,False,0,,False,False,False,0,0
+Trumpet,sendtrumpet.com,Digital Sales Rooms,200,True,,True,True,1,"ContactPoint,Organization,PostalAddress,SoftwareApplication,WebSite",True,True,False,4,4508
+Numeric,numeric.io,AI Month-End Close,200,True,,True,True,0,,False,False,False,0,1623
+Rillet,rillet.com,AI ERP for SaaS,200,True,"anthropic-ai,ccbot,claudebot,google-extended,gptbot",True,True,3,"Action,ContactPoint,EntryPoint,Organization,PostalAddress,WebSite",False,True,False,2,960
+Abacum,abacum.io,Mid-Market FP&A,200,True,,True,True,1,"ImageObject,Offer,Organization,PostalAddress,SoftwareApplication,WebSite",True,True,False,5,944
+Aleph,getaleph.com,FP&A Spreadsheet Platform,200,True,,True,True,1,"AggregateRating,ContactPoint,ImageObject,Offer,Organization,Person,Rating,Review,SoftwareApplication,WebApplication",True,True,False,5,1970
+Mosaic,mosaic.tech,Strategic Finance & FP&A,200,False,,False,False,2,"Answer,BreadcrumbList,EntryPoint,FAQPage,ImageObject,ListItem,Organization,PropertyValueSpecification,Question,ReadAction,SearchAction,SoftwareApplication,WebPage,WebSite",True,True,True,15,851
+Tesorio,tesorio.com,AR & Cash Flow Automation,200,True,,True,True,1,"ContactPoint,Organization,PostalAddress,WebSite",False,True,False,5,2672
+Puzzle,puzzle.io,Startup Accounting,200,True,,True,True,3,"Answer,FAQPage,Offer,Organization,Person,Question,SoftwareApplication,SpeakableSpecification,WebPage",True,True,True,3,2567
+Pigment,pigment.com,Enterprise Business Planning,200,True,,True,True,1,"AggregateRating,ImageObject,Organization,Person,Quotation,SoftwareApplication,WebPage,WebSite",True,True,False,3,3295
+Sprinto,sprinto.com,Compliance & SOC 2,403,True,,True,False,0,,False,False,False,0,0
+Secureframe,secureframe.com,Security Compliance,200,True,,True,True,2,"ContactPoint,Organization,PostalAddress,WebSite",False,True,False,5,770
+Thoropass,thoropass.com,Compliance + Audit,200,True,,True,False,1,"Answer,FAQPage,ImageObject,Organization,Person,Question,Review,WebPage",False,True,True,3,2422
+Scrut Automation,scrut.io,GRC & Risk Management,200,True,,True,True,2,"AggregateRating,ImageObject,Organization,Person,SoftwareApplication,WebSite",True,True,False,8,2918
+Anecdotes,anecdotes.ai,Enterprise GRC Data,200,True,,True,True,1,"ImageObject,Organization,PostalAddress,WebSite",False,True,False,4,2020
+Strike Graph,strikegraph.com,Flexible Compliance,200,True,,False,False,3,"Offer,Organization,SearchAction,SoftwareApplication,WebSite",True,True,False,4,1016
+TrustCloud,trustcloud.ai,Trust Assurance & GRC,200,True,,True,True,1,"AggregateRating,Audience,BreadcrumbList,ImageObject,ListItem,Offer,OfferCatalog,Organization,Person,PriceSpecification,Rating,Review,SearchAction,Service,SoftwareApplication,WebPage,WebSite",True,True,False,10,1421
+Conveyor,conveyor.com,Customer Trust Portal,200,True,,True,False,0,,False,False,False,0,1250
+Hyperproof,hyperproof.io,Continuous GRC Ops,200,True,,True,True,1,"BreadcrumbList,EntryPoint,ImageObject,ListItem,Organization,PropertyValueSpecification,ReadAction,SearchAction,WebPage,WebSite",False,True,False,4,252
+Oneleet,oneleet.com,Pentesting + Compliance,200,True,,True,True,1,"Answer,FAQPage,Organization,Question,WebPage,WebSite",False,True,True,0,2078
+Hightouch,hightouch.com,Composable CDP & Reverse ETL,200,True,,True,True,2,"Organization,WebSite",False,True,False,3,2154
+RudderStack,rudderstack.com,Warehouse-Native CDP,200,True,,True,True,2,"BreadcrumbList,ContactPoint,ImageObject,ListItem,Offer,OfferCatalog,Organization,Person,PostalAddress,QuantitativeValue,WebSite",False,True,False,5,1586
+Speakeasy,speakeasy.com,API SDK & Docs Tooling,200,True,,True,True,1,"BusinessAudience,ContactPoint,ImageObject,Offer,Organization,PostalAddress,SoftwareApplication,SpeakableSpecification,WebPage,WebSite",True,True,False,6,2132
+Fern,buildwithfern.com,API SDKs & Developer Docs,200,True,,True,True,0,,False,False,False,0,74257
+Stainless,stainless.com,SDK & MCP Generation,200,False,,False,False,1,"NewsArticle,Organization",False,True,False,0,387
+Knock,knock.app,Notification Infrastructure,200,True,,True,True,5,"Answer,BreadcrumbList,ContactPoint,Country,FAQPage,ListItem,MonetaryAmount,Organization,Person,PostalAddress,QuantitativeValue,Question,SoftwareApplication,WebPage,WebSite",True,True,True,8,2422
+Svix,svix.com,Webhooks as a Service,200,True,,True,True,3,"Answer,ContactPoint,FAQPage,Offer,Organization,Question,SoftwareApplication",True,True,True,4,1957
+WorkOS,workos.com,Enterprise SSO & SCIM,200,True,,True,True,1,"ContactPoint,Corporation,Person,PostalAddress",False,True,False,5,1738
+Hookdeck,hookdeck.com,Event Gateway & Webhooks,200,True,,True,True,0,,False,False,False,0,880
+Infisical,infisical.com,Secrets Management,200,True,,True,True,6,"ContactPoint,ImageObject,Organization,SoftwareApplication,WebSite",True,True,False,3,1866
+Doppler,doppler.com,SecretsOps Platform,200,True,,True,False,0,,False,False,False,0,10804
+Permit.io,permit.io,Full-Stack Authorization,200,True,,True,True,1,"Organization,SoftwareApplication",True,True,False,3,2059
+Cerbos,cerbos.dev,Authorization Layer,200,True,,True,True,1,"ContactPoint,Corporation,CreativeWork,ImageObject,Offer,Organization,Person,PostalAddress,SoftwareApplication,WebSite",True,True,False,9,4355
+Stytch,stytch.com,B2B Auth & Fraud Prevention,200,True,,True,True,0,,False,False,False,0,5975
+Chameleon,chameleon.io,In-App Product Adoption,200,True,,False,False,1,"Person,SoftwareApplication",True,False,False,0,2512
+Appcues,appcues.com,Product Adoption Platform,200,True,,True,False,1,Organization,False,True,False,3,1218
+Rocketlane,rocketlane.com,PSA & Client Onboarding,200,True,,True,True,2,"AggregateRating,ImageObject,Organization,Review,SoftwareApplication",True,True,False,4,2279
+GuideCX,guidecx.com,Client Onboarding,200,True,,True,False,1,"BreadcrumbList,ImageObject,ListItem,Organization,WebPage,WebSite",False,True,False,5,1852
+Arrows,arrows.to,HubSpot Onboarding Plans,200,True,,True,True,2,"Answer,FAQPage,Organization,Question,SoftwareApplication,WebSite",True,True,True,8,3641
+Baton,hellobaton.com,Implementation Management,200,True,,False,False,1,"BreadcrumbList,EntryPoint,ImageObject,ListItem,Organization,PropertyValueSpecification,ReadAction,SearchAction,WebPage,WebSite",False,True,False,4,938
+Vitally,vitally.io,Customer Success Platform,200,True,,True,False,2,"Organization,SearchAction,WebSite",False,True,False,4,1517
+Planhat,planhat.com,Customer Platform & NRR,200,True,,True,False,0,,False,False,False,0,44924
+Custify,custify.com,SaaS Customer Success,200,True,,True,True,2,"Organization,WebSite",False,True,False,3,3058
+Velaris,velaris.io,AI Customer Success,200,True,,True,True,1,"AggregateRating,Organization,PostalAddress,WebApplication,WebPage,Website",True,True,False,4,1607
+Pylon,usepylon.com,B2B Support Platform,200,True,,True,True,1,"Organization,WebSite",False,True,False,2,1168
+Plain,plain.com,Developer & B2B Support,200,True,,True,True,2,"ImageObject,Organization,Person,WebApplication,WebPage,WebSite",True,True,False,5,1150
+Unthread,unthread.io,Slack-Native Helpdesk,200,True,"anthropic-ai,ccbot,claudebot,google-extended,gptbot",True,True,2,"Answer,FAQPage,Organization,Question,WebPage,WebSite",False,True,True,2,950
+Thena,thena.ai,B2B Slack CX & Ticketing,200,True,,True,True,1,"ContactPoint,Organization,Person,PostalAddress",False,True,False,7,1232
+Assembled,assembled.com,Support Workforce & AI,200,True,,True,True,1,"ContactPoint,Organization,WebSite",False,True,False,5,1736
+Forethought,forethought.ai,Agentic CX & Support AI,200,True,,True,True,1,"ContactPoint,ImageObject,Offer,Organization,Person,PostalAddress,SoftwareApplication,WebPage,WebSite",True,True,False,2,1796
+Help Scout,helpscout.com,Shared Inbox & Helpdesk,200,True,,True,True,2,"Corporation,WebSite",False,True,False,7,913
+Loris,loris.ai,Conversational CX Intelligence,200,False,,False,False,2,"Answer,Brand,BreadcrumbList,CollectionPage,FAQPage,ImageObject,ItemList,ListItem,Organization,Question,WebSite",False,True,True,4,1699
+Canny,canny.io,Product Feedback & Roadmaps,200,True,,True,True,1,"BreadcrumbList,ContactPoint,ListItem,Offer,Organization,SoftwareApplication,UnitPriceSpecification,WebPage,WebSite",True,True,False,5,1205
+Common Room,commonroom.io,GTM Signal Intelligence,200,True,,True,True,9,"Answer,ContactPoint,FAQPage,ImageObject,Organization,Person,Question,Rating,Review",False,True,True,2,1524
+UserGems,usergems.com,Champion Tracking & Signals,200,True,"claudebot,google-extended,gptbot",True,True,1,"Answer,FAQPage,ImageObject,Organization,Question,SoftwareApplication,WebPage,WebSite",True,True,True,2,1301
+Warmly,warmly.ai,Website Deanonymization,200,True,,True,False,1,"ImageObject,Offer,Organization,SoftwareApplication,WebPage",True,True,False,3,1244
+Koala,getkoala.com,B2B Intent & Visitor Signals,200,True,,False,False,0,,False,False,False,0,881
+HockeyStack,hockeystack.com,B2B Attribution & GTM BI,200,True,,True,True,1,"ContactPoint,Offer,Organization,PostalAddress,PropertyValue,SoftwareApplication",True,True,False,4,1492
+Dreamdata,dreamdata.io,B2B Revenue Attribution,200,True,,True,True,3,"LocalBusiness,Organization,WebSite",False,True,False,3,245
+Factors.ai,factors.ai,Account Intelligence & Attribution,200,True,,True,True,1,"AggregateRating,ContactPoint,Offer,Organization,Person,Rating,Review,SoftwareApplication,UnitPriceSpecification",True,True,False,3,2518
+Metadata.io,metadata.io,B2B Demand Gen Automation,200,True,,True,True,3,"AggregateRating,Answer,ContactPoint,FAQPage,Organization,Person,PostalAddress,Question,SoftwareApplication",True,True,True,4,2554
+Breadcrumbs,breadcrumbs.io,Predictive Lead Scoring,200,True,,True,False,1,"Article,ImageObject,Organization,Person,SearchAction,WebPage,WebSite",False,True,False,0,763
+MadKudu,madkudu.com,PLG Lead Scoring & Signals,403,False,,False,False,0,,False,False,False,0,0
+Pave,pave.com,Compensation Management,200,True,,True,True,2,"ContactPoint,EntryPoint,ImageObject,Organization,Person,PostalAddress,SearchAction,SoftwareApplication,WebPage,WebSite",True,True,False,7,3505
+Ravio,ravio.com,Tech Compensation Benchmarks,429,False,,False,False,0,,False,False,False,0,0
+ChartHop,charthop.com,People Ops & Org Planning,200,True,,True,True,1,"Organization,PostalAddress",False,True,False,3,2276
+Ashby,ashbyhq.com,All-in-One Recruiting & ATS,200,True,,True,True,1,"ImageObject,Organization,Person,WebSite",False,True,False,3,619
+Gem,gem.com,Talent Engagement & ATS,200,True,,True,True,2,"BreadcrumbList,ImageObject,ListItem,Organization,WebPage,WebSite",False,True,False,0,3030
+Pinpoint,pinpointhq.com,Mid-Market ATS,200,True,,True,True,4,"ImageObject,Organization,WebPage,WebSite",False,True,False,2,2242
+Finch,tryfinch.com,Unified Employment API,200,True,,True,True,1,"AboutPage,Certification,ContactPoint,Offer,Organization,Person,PostalAddress",False,True,False,5,1029
+Merge,merge.dev,Unified B2B Integrations API,200,True,,True,True,0,,False,False,False,0,1381
+Knit,getknit.dev,Embedded Unified API,200,True,,True,True,1,"AggregateRating,ImageObject,Organization,Person,Rating,Review,SearchAction,SoftwareApplication,WebAPI,WebPage,WebSite",True,True,False,7,1222
+Juro,juro.com,Browser-Native CLM,200,True,,True,False,0,,False,False,False,0,1064
+SpotDraft,spotdraft.com,AI Contract Lifecycle (CLM),200,True,,True,True,1,"Organization,PostalAddress,WebSite",False,True,False,5,1491
+LinkSquares,linksquares.com,AI Legal & Post-Sign CLM,200,True,,True,True,1,"Audience,ContactPoint,ImageObject,Offer,Organization,ReadAction,SoftwareApplication,WebPage,WebSite",True,True,False,5,797
+Malbek,malbek.io,Enterprise CLM,200,True,,True,False,2,"ImageObject,Organization,SiteNavigationElement,WebSite",False,True,False,4,744
+Tropic,tropicapp.io,Intelligent Procurement,200,True,,True,True,2,"Answer,FAQPage,ImageObject,Organization,Question,WebPage,WebSite",False,True,True,3,2626
+Vertice,vertice.one,SaaS & Cloud Spend Optimization,200,True,,True,True,1,"ContactPoint,ImageObject,Organization,SoftwareApplication,WebSite",True,True,False,2,1256
+Procurify,procurify.com,Procure-to-Pay Automation,200,True,,True,True,2,"Answer,FAQPage,ImageObject,Organization,Question,SearchAction,WebPage,WebSite",False,True,True,7,2931
